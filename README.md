@@ -1,7 +1,7 @@
 ﻿# 🤘 Hi! I'm Augusto
 
-- 🚀 &nbsp; Working as web developer in Konecta Brazil!
-- 🌳 &nbsp; Currently deepening my knowledge in C++/Arduino and Python.
+- 🚀 &nbsp; Working as Full Stack web developer in Konecta Brazil!
+- 🌳 &nbsp; Currently deepening my knowledge in AI and Python.
 - 🎓 &nbsp; FIAP - Internet Systems | ITB - Internet computing | Online courses.
 - ☎️ &nbsp; [LinkedIn](https://www.linkedin.com/in/augusto-seabra-455b9b148/).
 
@@ -37,3 +37,4 @@
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+
