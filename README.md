@@ -1,8 +1,9 @@
 ﻿# 🤘 Hi! I'm Augusto
 
 - 🚀 &nbsp; Working as Full Stack web developer in Konecta Brazil!
-- 🌳 &nbsp; Currently deepening my knowledge in AI and Python.
+- 🌳 &nbsp; Currently deepening my knowledge in AI and software architecture.
 - 🎓 &nbsp; FIAP - Internet Systems | ITB - Internet computing | Online courses.
+- ⭐​ &nbsp; [Portfolio](https://skti-dev.github.io/portfolio-vue-3/).
 - ☎️ &nbsp; [LinkedIn](https://www.linkedin.com/in/augusto-seabra-455b9b148/).
 
 #### 📚 &nbsp; Skills:
